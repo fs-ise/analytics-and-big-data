@@ -53,3 +53,11 @@ Lecture:
 
 - Clarify that tidy data structure is expected by many Python and R tools (ML models)
 - Clarify that snowflake, ... schemata belong to the context of OLAP
+- Add examples exercise to business value process (see https://chatgpt.com/c/6abf35fc-1d98-83eb-9164-f6023f5ecc81)
+- Include a glossary like this:
+
+      Model answer (3/3)
+      Cross-validation and hyperparameter tuning work together by testing different hyperparameter combinations across multiple training and validation splits. The validation scores are averaged for each combination, and the combination with the best average performance is selected. This helps find hyperparameters that improve the model's generalisation to unseen data.
+
+      Granularity describes the level of detail at which facts are stored in a data warehouse. It determines what each row in a fact table represents and influences storage requirements, flexibility and analytical possibilities.
+      For example, a restaurant can store sales data at the individual transaction level (each dish sold) or aggregate it at the daily or monthly level. Transaction-level granularity allows more detailed analysis but requires more storage, while monthly granularity reduces data volume but limits analysis.
