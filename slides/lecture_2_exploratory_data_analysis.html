@@ -222,17 +222,6 @@
     }
   </style>
   <style>
-  div.callout-objective.callout {
-    border-left-color: #0d6efd;
-  }
-  div.callout-objective.callout-style-default > .callout-header {
-    background-color: rgba(13, 110, 253, 0.13);
-  }
-  div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-    content: '🎯';
-    background-image: none;
-  }
   div.callout-confidential.callout {
     border-left-color: #dc3545;
   }
@@ -244,15 +233,15 @@
     content: '🔒';
     background-image: none;
   }
-  div.callout-resource.callout {
+  div.callout-objective.callout {
     border-left-color: #0d6efd;
   }
-  div.callout-resource.callout-style-default > .callout-header {
+  div.callout-objective.callout-style-default > .callout-header {
     background-color: rgba(13, 110, 253, 0.13);
   }
-  div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
-    content: '🔗';
+  div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+    content: '🎯';
     background-image: none;
   }
   div.callout-self-service.callout {
@@ -264,6 +253,17 @@
   div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
   div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
     content: '🛠️';
+    background-image: none;
+  }
+  div.callout-resource.callout {
+    border-left-color: #0d6efd;
+  }
+  div.callout-resource.callout-style-default > .callout-header {
+    background-color: rgba(13, 110, 253, 0.13);
+  }
+  div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
+    content: '🔗';
     background-image: none;
   }
   </style>
@@ -1175,7 +1175,7 @@ scatter plots<br>clustering
 <li><p>The graph shows the range of observations on the horizontal axis, with a bar showing how many times each value occurred in the data set.</p></li>
 </ul>
 </div><div class="column" style="width:50%;">
-<div id="b6e02ef2" class="cell" data-execution_count="2">
+<div id="b7d8dea3" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1196,7 +1196,7 @@ scatter plots<br>clustering
 <li>Example: On a party, you meet many other students, and you ask what they are studying.</li>
 </ul>
 </div><div class="column" style="width:50%;">
-<div id="33dd4362" class="cell" data-execution_count="3">
+<div id="deeb0780" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1222,7 +1222,7 @@ scatter plots<br>clustering
 </ul></li>
 </ul>
 </div><div class="column" style="width:50%;">
-<div id="dab8ebab" class="cell" data-execution_count="4">
+<div id="b8c75012" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1245,7 +1245,7 @@ scatter plots<br>clustering
 <li><p>One can – for example – see that there is a higher spread in group 2A compared to the others</p></li>
 </ul>
 </div><div class="column" style="width:50%;">
-<div id="5a60ec47" class="cell" data-execution_count="5">
+<div id="ba638940" class="cell" data-execution_count="5">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1297,7 +1297,7 @@ But in many cases, we are interested in the interactions between variables.
 {\sqrt{\sum_{i=1}^{n}(x_i-\bar{x})^2}\sqrt{\sum_{i=1}^{n}(y_i-\bar{y})^2}}\]</span></p>
 <div class="columns">
 <div class="column" style="width:50%;">
-<div id="0b281e4f" class="cell" data-execution_count="6">
+<div id="9ce8e857" class="cell" data-execution_count="6">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1307,7 +1307,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 </div><div class="column" style="width:50%;">
-<div id="860385b0" class="cell" data-fig-height="1" data-fig-width="4" data-execution_count="7">
+<div id="42015e4d" class="cell" data-fig-height="1" data-fig-width="4" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1520,7 +1520,7 @@ But in many cases, we are interested in the interactions between variables.
 <div class="quarto-layout-panel" data-layout="[25,25,25,25]">
 <div class="quarto-layout-row">
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="b8680e5e" class="cell" data-execution_count="9">
+<div id="89c06ac2" class="cell" data-execution_count="9">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1531,7 +1531,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="d46cfab0" class="cell" data-execution_count="10">
+<div id="ea14cfec" class="cell" data-execution_count="10">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1542,7 +1542,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="7ed3eaf8" class="cell" data-execution_count="11">
+<div id="6f8e38fc" class="cell" data-execution_count="11">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1553,7 +1553,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="0ba193a8" class="cell" data-execution_count="12">
+<div id="e2cccab5" class="cell" data-execution_count="12">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1566,7 +1566,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 <div class="quarto-layout-row">
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="449d4b09" class="cell" data-execution_count="13">
+<div id="3e1c391b" class="cell" data-execution_count="13">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1577,7 +1577,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="4b458c34" class="cell" data-execution_count="14">
+<div id="c418872b" class="cell" data-execution_count="14">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1588,7 +1588,7 @@ But in many cases, we are interested in the interactions between variables.
 </div>
 </div>
 <div class="fragment quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<div id="ff29c258" class="cell" data-execution_count="15">
+<div id="fc687943" class="cell" data-execution_count="15">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -1647,7 +1647,7 @@ But in many cases, we are interested in the interactions between variables.
 </ul>
 <div class="fragment">
 <p><strong>Example metric:</strong> within-cluster variance (inertia)</p>
-<div id="a56b4d57" class="cell" data-execution_count="16">
+<div id="7855b8c2" class="cell" data-execution_count="16">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -1689,7 +1689,7 @@ But in many cases, we are interested in the interactions between variables.
 </ul>
 <div class="fragment">
 <p>Choose k that <strong>maximizes the score</strong></p>
-<div id="5471e7bd" class="cell" data-execution_count="17">
+<div id="4565ddde" class="cell" data-execution_count="17">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -1737,7 +1737,7 @@ But in many cases, we are interested in the interactions between variables.
 <p>A dendrogram is a tree diagram frequently used to illustrate the arrangement of the clusters produced by hierarchical clustering. The y-axis represents the value of this distance metric (e.g.&nbsp;Euclidean distance) between the clusters.</p>
 <p>In a dendrogram the widths of the horizontal lines give an impression about the dissimilarity of the merging object. Thus, a good cluster number might be at a point from where the width of the following horizontal lines is significantly shorter.</p>
 <p>This allows us to explore clusters at <strong>multiple levels of granularity</strong>.</p>
-<div id="fba28978" class="cell" data-execution_count="18">
+<div id="2753cbfc" class="cell" data-execution_count="18">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>

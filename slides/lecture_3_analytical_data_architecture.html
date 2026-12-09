@@ -225,28 +225,6 @@
   <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
   <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
   <style>
-  div.callout-objective.callout {
-    border-left-color: #0d6efd;
-  }
-  div.callout-objective.callout-style-default > .callout-header {
-    background-color: rgba(13, 110, 253, 0.13);
-  }
-  div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
-    content: '🎯';
-    background-image: none;
-  }
-  div.callout-self-service.callout {
-    border-left-color: #198754;
-  }
-  div.callout-self-service.callout-style-default > .callout-header {
-    background-color: rgba(25, 135, 84, 0.13);
-  }
-  div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
-    content: '🛠️';
-    background-image: none;
-  }
   div.callout-confidential.callout {
     border-left-color: #dc3545;
   }
@@ -267,6 +245,28 @@
   div.callout-resource .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
   div.callout-resource.callout-style-default .callout-icon::before, div.callout-resource.callout-titled .callout-icon::before {
     content: '🔗';
+    background-image: none;
+  }
+  div.callout-self-service.callout {
+    border-left-color: #198754;
+  }
+  div.callout-self-service.callout-style-default > .callout-header {
+    background-color: rgba(25, 135, 84, 0.13);
+  }
+  div.callout-self-service .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-self-service.callout-style-default .callout-icon::before, div.callout-self-service.callout-titled .callout-icon::before {
+    content: '🛠️';
+    background-image: none;
+  }
+  div.callout-objective.callout {
+    border-left-color: #0d6efd;
+  }
+  div.callout-objective.callout-style-default > .callout-header {
+    background-color: rgba(13, 110, 253, 0.13);
+  }
+  div.callout-objective .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-objective.callout-style-default .callout-icon::before, div.callout-objective.callout-titled .callout-icon::before {
+    content: '🎯';
     background-image: none;
   }
   </style>
@@ -698,15 +698,82 @@
 </section>
 <section id="star-schema-table-design-ii" class="slide level2">
 <h2>Star schema table design (II)</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="../images/slides_43.png" class="quarto-figure quarto-figure-center" style="width:50.0%"></p>
-</figure>
-</div>
+<div class="star-schema-layout">
+<div class="star-schema-diagram">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
 
-<aside><div>
-<p>— Source: https://www.guru99.com/star-snowflake-data-warehousing.html</p>
-</div></aside></section>
+<pre class="mermaid mermaid-js">erDiagram
+    DEALER ||..o{ REVENUE : ""
+    DATE ||..o{ REVENUE : ""
+    REVENUE }o..|| BRANCH : ""
+    REVENUE }o..|| PRODUCT : ""
+
+    DEALER {
+        int Dealer_ID PK
+        int Location_ID
+        int Country_ID
+        string Dealer_Name
+        string Dealer_Contact
+    }
+
+    DATE {
+        int Date_ID PK
+        int Year
+        int Month
+        int Quarter
+        date Date
+    }
+
+    REVENUE {
+        int Dealer_ID FK
+        int Product_ID FK
+        int Branch_ID FK
+        int Date_ID FK
+        int Units_Sold "Measure"
+        float Revenue "Measure"
+    }
+
+    BRANCH {
+        int Branch_ID PK
+        string Name
+        string Address
+        string Country
+    }
+
+    PRODUCT {
+        int Product_ID PK
+        string Product_Name
+        int Model_ID
+        int Variant_ID
+    }
+
+    style REVENUE fill:#e5f5c5,stroke:#77933c
+    style DEALER fill:#eeeeee,stroke:#999999
+    style DATE fill:#eeeeee,stroke:#999999
+    style BRANCH fill:#eeeeee,stroke:#999999
+    style PRODUCT fill:#eeeeee,stroke:#999999
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div>
+<div class="star-schema-note fragment" data-fragment-index="0">
+<p>Multiple facets possible</p>
+</div>
+<div class="star-schema-connector fragment" data-fragment-index="0" aria-hidden="true">
+
+</div>
+<div class="star-schema-row-highlight fragment" data-fragment-index="0" aria-hidden="true">
+
+</div>
+</div>
+</section>
 <section id="star-schema-example" class="slide level2">
 <h2>Star schema example</h2>
 <div class="quarto-figure quarto-figure-center">
