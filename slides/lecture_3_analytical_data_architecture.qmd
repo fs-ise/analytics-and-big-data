@@ -283,7 +283,6 @@ digraph G {
 ![](../images/slides_40.png){fig-align="center" width="60%"}
 
 
-
 ## Star schema table design (I)
 
 ![](../images/slides_47_new.png){fig-align="center" width="50%"}
@@ -291,12 +290,76 @@ digraph G {
 
 ## Star schema table design (II)
 
-![](../images/slides_43.png){fig-align="center" width="50%"}
+::: {.star-schema-layout}
 
-::: aside
-— Source: https://www.guru99.com/star-snowflake-data-warehousing.html
+::: {.star-schema-diagram}
+```{mermaid}
+
+erDiagram
+    DEALER ||..o{ REVENUE : ""
+    DATE ||..o{ REVENUE : ""
+    REVENUE }o..|| BRANCH : ""
+    REVENUE }o..|| PRODUCT : ""
+
+    DEALER {
+        int Dealer_ID PK
+        int Location_ID
+        int Country_ID
+        string Dealer_Name
+        string Dealer_Contact
+    }
+
+    DATE {
+        int Date_ID PK
+        int Year
+        int Month
+        int Quarter
+        date Date
+    }
+
+    REVENUE {
+        int Dealer_ID FK
+        int Product_ID FK
+        int Branch_ID FK
+        int Date_ID FK
+        int Units_Sold "Measure"
+        float Revenue "Measure"
+    }
+
+    BRANCH {
+        int Branch_ID PK
+        string Name
+        string Address
+        string Country
+    }
+
+    PRODUCT {
+        int Product_ID PK
+        string Product_Name
+        int Model_ID
+        int Variant_ID
+    }
+
+    style REVENUE fill:#e5f5c5,stroke:#77933c
+    style DEALER fill:#eeeeee,stroke:#999999
+    style DATE fill:#eeeeee,stroke:#999999
+    style BRANCH fill:#eeeeee,stroke:#999999
+    style PRODUCT fill:#eeeeee,stroke:#999999
+```
 :::
 
+
+::: {.star-schema-note .fragment data-fragment-index="0"}
+Multiple facets possible
+:::
+
+::: {.star-schema-connector .fragment data-fragment-index="0" aria-hidden="true"}
+:::
+
+::: {.star-schema-row-highlight .fragment data-fragment-index="0" aria-hidden="true"}
+:::
+
+:::
 
 ## Star schema example
 
